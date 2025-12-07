@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Pizza base -->
+    <path
+        android:fillColor="#F4A460"
+        android:pathData="M60,10C35.8,10 16,29.8 16,54s19.8,44 44,44 44,-19.8 44,-44S84.2,10 60,10z"/>
+    <!-- BBQ sauce -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M60,20C38.9,20 22,36.9 22,58s16.9,38 38,38 38,-16.9 38,-38S81.1,20 60,20z"/>
+    <!-- Cheese -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M60,30C42.0,30 28,44.0 28,60s14.0,30 32,30 32,-14.0 32,-30S78.0,30 60,30z"/>
+    <!-- Chicken pieces -->
+    <path
+        android:fillColor="#DEB887"
+        android:pathData="M45,40L50,45L45,50L40,45Z"/>
+    <path
+        android:fillColor="#DEB887"
+        android:pathData="M75,40L80,45L75,50L70,45Z"/>
+    <path
+        android:fillColor="#DEB887"
+        android:pathData="M60,55L65,60L60,65L55,60Z"/>
+    <!-- Red onions -->
+    <path
+        android:fillColor="#FF6347"
+        android:pathData="M45,70m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"/>
+    <path
+        android:fillColor="#FF6347"
+        android:pathData="M75,70m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"/>
+    <!-- Cilantro -->
+    <path
+        android:fillColor="#228B22"
+        android:pathData="M60,80L65,85L60,90L55,85Z"/>
+</vector>

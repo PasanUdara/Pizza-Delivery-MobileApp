@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors (60%) - Orange-red pizza theme -->
+    <color name="primary">#FF5722</color>
+    <color name="primary_dark">#E64A19</color>
+    <color name="primary_light">#FFCCBC</color>
+    
+    <!-- Secondary Colors (30%) - Yellow -->
+    <color name="secondary">#FFC107</color>
+    <color name="secondary_dark">#FF8F00</color>
+    <color name="secondary_light">#FFECB3</color>
+    
+    <!-- Accent Colors (10%) - Green -->
+    <color name="accent">#4CAF50</color>
+    <color name="accent_dark">#388E3C</color>
+    <color name="accent_light">#C8E6C9</color>
+    
+    <!-- Additional Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#757575</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="dark_gray">#424242</color>
+    <color name="transparent">#00000000</color>
+</resources>

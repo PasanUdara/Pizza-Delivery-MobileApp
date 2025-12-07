@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Pizza base -->
+    <path
+        android:fillColor="#F4A460"
+        android:pathData="M60,10C35.8,10 16,29.8 16,54s19.8,44 44,44 44,-19.8 44,-44S84.2,10 60,10z"/>
+    <!-- Tomato sauce -->
+    <path
+        android:fillColor="#DC143C"
+        android:pathData="M60,20C38.9,20 22,36.9 22,58s16.9,38 38,38 38,-16.9 38,-38S81.1,20 60,20z"/>
+    <!-- Cheese -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M60,30C42.0,30 28,44.0 28,60s14.0,30 32,30 32,-14.0 32,-30S78.0,30 60,30z"/>
+    <!-- Mushrooms -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M37,35a8,5 0,1 1,16 0a8,5 0,1 1,-16 0"/>
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M67,35a8,5 0,1 1,16 0a8,5 0,1 1,-16 0"/>
+    <!-- Bell peppers -->
+    <path
+        android:fillColor="#32CD32"
+        android:pathData="M50,55L55,60L50,65L45,60Z"/>
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M70,55L75,60L70,65L65,60Z"/>
+    <!-- Olives -->
+    <path
+        android:fillColor="#2F4F4F"
+        android:pathData="M60,75m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+</vector>
